@@ -1,2 +1,2 @@
-# WaterWizard
-a water restriction alert application 
+# AquaWatch SA
+a water restriction alert application to help save everyone water
